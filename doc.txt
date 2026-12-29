@@ -1,0 +1,90 @@
+i created a database name StockSence in my SSMS 
+imported table names listed bellow 
+
+1. fulfilment_operations
+2. inventory
+3. orders_items
+4. orders
+5. purchase_orders
+6. products
+7. warehouses
+8. supplier
+
+i created a local ER diagram on website 
+
+now over task is to build that on SSMS 
+
+What do we need to check before creating relationships?
+Check                    								What we need to verify
+
+Data types											Whether connecting ID columns have compatible data types
+Primary key uniqueness						Whether every primary key value is unique
+Primary key NULLs								Whether any primary key contains NULL
+Foreign key NULLs								Whether missing references exist and are acceptable
+Referential integrity								Whether every non-NULL foreign key has a matching parent record
+Cardinality											Whether relationships are one-to-one or one-to-many
+Existing constraints								Whether SQL Server already has any PK or FK constraints
+
+what is orphan record	
+
+we check the Primary key null values across all the tables 
+all 16 validation return zero rows 
+we can move further now 
+
+
+now comes to foreign key validation 
+all 9 query return zero rows 
+
+This confirms that:
+- All eight proposed primary keys contain unique values with no NULLs.
+- All nine proposed foreign keys have matching parent records.
+- There are no orphan records or NULL foreign keys among those nine relationships.
+
+
+Relationship cardinality validation
+3. SQL queries for cardinality validation
+We will use two SQL functions:
+- COUNT(*) — counts the total number of records.
+- COUNT(DISTINCT column_name) — counts the unique ID values.
+
+
+
+Total orders                                         500,000
+Order items											700,000
+Unique products									8,000
+Warehouses											24
+Unique suppliers in purchase orders	600
+Historical inventory period					731 days
+
+
+
+Metric																					Result
+Average order items per order											1.4
+Average inventory records per product								20
+Average purchase order records per product						10
+Orders with fulfillment records											40.59%
+Average fulfillment operations per represented order		1.28
+
+
+
+Our EDA will cover:
+- Database and dataset understanding
+- Missing values and duplicate records
+- Numerical and categorical analysis
+- Sales and demand analysis
+- Product and category performance
+- Seasonality and trends
+- Outliers and anomalies
+- Inventory and returns analysis
+
+
+
+1	Load demand datasets					Retrieve data from SQL views
+2	Dataset understanding					Shape, data types and date coverage
+3	Descriptive statistics						Understand demand distribution
+4	Daily demand analysis					Identify overall demand trends
+5	Monthly and weekly analysis			Identify demand patterns
+6	Category analysis							Compare category performance
+7	Product analysis								Identify fast and slow-moving products
+8	Outlier analysis								Identify unusual demand
+9	EDA findings									Draw business and forecasting insights
