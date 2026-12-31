@@ -1,12 +1,11 @@
-# StockSense
+<p align="center">
+  <img src="Plot/StockSense_banner.svg" alt="StockSense — Demand Forecasting, Revenue Scenarios & Inventory Risk" width="100%" />
+</p>
 
-**End-to-end retail demand forecasting, revenue scenario planning, and inventory risk analysis** built with Python, SQL Server, scikit-learn, statsmodels, XGBoost, and Streamlit.
-
-![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
-![Streamlit 1.69](https://img.shields.io/badge/Streamlit-1.69-FF4B4B?logo=streamlit&logoColor=white)
-![scikit-learn 1.10](https://img.shields.io/badge/scikit--learn-1.10-F7931E?logo=scikitlearn&logoColor=white)
-![Git LFS](https://img.shields.io/badge/Storage-Git%20LFS-blue?logo=git&logoColor=white)
-![Tests](https://img.shields.io/badge/Unit%20Tests-25%20passing-2EA043)
+<p align="center">
+  <strong>End-to-end retail demand forecasting, revenue scenario planning, and inventory risk analysis</strong><br />
+  built with Python, SQL Server, scikit-learn, statsmodels, XGBoost, and Streamlit.
+</p>
 
 StockSense forecasts recorded sales for **January 1–28, 2026** from two years of historical data (**January 2024 – December 2025**, 672 observed dates) across three granularities: **Business**, **16 categories**, and **8,000 products**. The local Streamlit dashboard lets you adjust selling price, available stock, and safety stock to evaluate shortage exposure, stock cover, and suggested order quantities—without modifying the underlying database.
 

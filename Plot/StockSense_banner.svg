@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="StockSense — Demand Forecasting, Revenue Scenarios, and Inventory Risk">
+  <defs>
+    <!-- Deep charcoal gradient matching StockSense dark theme -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f12" />
+      <stop offset="52%" stop-color="#10161a" />
+      <stop offset="100%" stop-color="#0c1815" />
+    </linearGradient>
+
+    <!-- Subtle glowing border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#68efad" stop-opacity="0.45" />
+      <stop offset="45%" stop-color="#22303a" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#5c9ce6" stop-opacity="0.4" />
+    </linearGradient>
+
+    <!-- Animated title shimmer gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f3f6fa" />
+      <stop offset="35%" stop-color="#f3f6fa" />
+      <stop offset="50%" stop-color="#68efad" />
+      <stop offset="65%" stop-color="#f3f6fa" />
+      <stop offset="100%" stop-color="#f3f6fa" />
+      <animate attributeName="x1" values="-100%;100%" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Ambient glow orbs -->
+    <radialGradient id="orbMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#68efad" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#68efad" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#68efad" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5c9ce6" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#5c9ce6" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#5c9ce6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38d9a9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38d9a9" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Forecast curve & area gradients -->
+    <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c9ce6" stop-opacity="0.2" />
+      <stop offset="45%" stop-color="#68efad" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#68efad" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#68efad" stop-opacity="0" />
+      <stop offset="28%" stop-color="#5c9ce6" stop-opacity="0.09" />
+      <stop offset="72%" stop-color="#68efad" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#68efad" stop-opacity="0.06" />
+    </linearGradient>
+
+    <!-- Translucent dark-glass card surface -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2429" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#12181c" stop-opacity="0.82" />
+    </linearGradient>
+
+    <!-- Icon background -->
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19332a" />
+      <stop offset="100%" stop-color="#13222b" />
+    </linearGradient>
+
+    <!-- Subtle top sheen line -->
+    <linearGradient id="topLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#68efad" stop-opacity="0" />
+      <stop offset="50%" stop-color="#68efad" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#5c9ce6" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle dot grid pattern -->
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8ea3b0" fill-opacity="0.14" />
+    </pattern>
+
+    <!-- Soft shadow for floating glass cards -->
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+
+    <!-- Soft glow filter for curve & dots -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="canvasClip">
+      <rect x="2" y="2" width="1196" height="336" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- Base background -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="340" fill="url(#dotGrid)" />
+
+    <!-- Drifting ambient glow orbs -->
+    <circle cx="940" cy="110" r="260" fill="url(#orbMint)">
+      <animate attributeName="cx" values="940;880;940" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      <animate attributeName="cy" values="110;145;110" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+    </circle>
+    <circle cx="760" cy="280" r="220" fill="url(#orbBlue)">
+      <animate attributeName="cx" values="760;820;760" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      <animate attributeName="cy" values="280;240;280" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+    </circle>
+    <circle cx="150" cy="60" r="190" fill="url(#orbSoft)">
+      <animate attributeName="cy" values="60;95;60" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+    </circle>
+
+    <!-- Background floating forecast area & curve -->
+    <g opacity="0.9">
+      <path d="M560 340 L560 286 C640 274, 700 242, 770 250 C840 258, 900 185, 975 178 C1050 171, 1115 112, 1210 92 L1210 340 Z" fill="url(#areaGrad)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      </path>
+      <path d="M560 286 C640 274, 700 242, 770 250 C840 258, 900 185, 975 178 C1050 171, 1115 112, 1210 92" fill="none" stroke="url(#curveGrad)" stroke-width="2.2" stroke-dasharray="8 6" filter="url(#glow)">
+        <animate attributeName="stroke-dashoffset" values="0;-28" dur="2.6s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      </path>
+    </g>
+
+    <!-- Sweeping top shimmer bar -->
+    <rect x="-320" y="2" width="320" height="2" fill="url(#topLineGrad)">
+      <animate attributeName="x" values="-320;1200" dur="5.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Ambient floating particles -->
+    <g>
+      <circle cx="620" cy="70" r="2.2" fill="#68efad" opacity="0.55">
+        <animate attributeName="cy" values="84;52;84" dur="6.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.25;0.7;0.25" dur="6.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="642" cy="242" r="1.8" fill="#5c9ce6" opacity="0.5">
+        <animate attributeName="cy" values="256;224;256" dur="7.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.2;0.65;0.2" dur="7.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="912" cy="40" r="2.4" fill="#68efad" opacity="0.45">
+        <animate attributeName="cy" values="48;22;48" dur="5.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.2;0.65;0.2" dur="5.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1158" cy="212" r="3" fill="#68efad" opacity="0.5">
+        <animate attributeName="cy" values="228;190;228" dur="6.7s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.2;0.75;0.2" dur="6.7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1095" cy="296" r="2.1" fill="#5c9ce6" opacity="0.45">
+        <animate attributeName="cy" values="308;280;308" dur="5.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.2;0.7;0.2" dur="5.3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="712" cy="292" r="2.5" fill="#68efad" opacity="0.4">
+        <animate attributeName="cy" values="306;274;306" dur="8.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.18;0.6;0.18" dur="8.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="525" cy="54" r="1.9" fill="#5c9ce6" opacity="0.45">
+        <animate attributeName="cy" values="64;38;64" dur="6.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.15;0.55;0.15" dur="6.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="595" cy="178" r="1.6" fill="#68efad" opacity="0.45">
+        <animate attributeName="cy" values="188;162;188" dur="5.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <animate attributeName="opacity" values="0.15;0.6;0.15" dur="5.9s" repeatCount="indefinite" />
+      </circle>
+      <!-- Tiny floating diamond sparkles -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="6.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <rect x="1146" y="42" width="6" height="6" rx="1" fill="#68efad" opacity="0.45" transform="rotate(45 1149 45)">
+          <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6.4s" repeatCount="indefinite" />
+        </rect>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="7.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <rect x="740" y="182" width="5" height="5" rx="1" fill="#5c9ce6" opacity="0.4" transform="rotate(45 742.5 184.5)">
+          <animate attributeName="opacity" values="0.18;0.6;0.18" dur="7.3s" repeatCount="indefinite" />
+        </rect>
+      </g>
+    </g>
+
+    <!-- LEFT SECTION: Floating Emblem + Title + Tagline + Integrated Chips -->
+    <g>
+      <!-- Floating StockSense logo mark -->
+      <g filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+        <rect x="64" y="64" width="62" height="62" rx="15" fill="url(#iconGrad)" stroke="#68efad" stroke-opacity="0.45" stroke-width="1.4" />
+        <!-- Bars inside emblem -->
+        <rect x="78" y="102" width="7" height="12" rx="2" fill="#5c9ce6" fill-opacity="0.7" />
+        <rect x="89" y="93" width="7" height="21" rx="2" fill="#68efad" fill-opacity="0.75" />
+        <rect x="100" y="84" width="7" height="30" rx="2" fill="#68efad" />
+        <!-- Trendline inside emblem -->
+        <path d="M77 95 L91 86 L101 89 L114 75" fill="none" stroke="#f3f6fa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="114" cy="75" r="3" fill="#68efad">
+          <animate attributeName="r" values="2.6;3.8;2.6" dur="2.4s" repeatCount="indefinite" />
+        </circle>
+      </g>
+
+      <!-- Main Title with subtle animated shimmer -->
+      <text x="144" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="url(#titleGrad)">StockSense</text>
+
+      <!-- Concise tagline -->
+      <text x="66" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#c2ced8">Demand Forecasting  ·  Revenue Scenarios  ·  Inventory Risk</text>
+
+      <!-- Secondary context line -->
+      <text x="66" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#7c8e9e">Jan 2024 – Dec 2025 history  →  Jan 1–28, 2026 interactive forecast</text>
+
+      <!-- Integrated dark-glass tech chips -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+        <!-- Python 3.13 -->
+        <rect x="66" y="236" width="118" height="32" rx="16" fill="#161f26" stroke="#2c3e4d" stroke-width="1" />
+        <circle cx="84" cy="252" r="4" fill="#5c9ce6" />
+        <text x="95" y="256" fill="#dce6ef">Python 3.13</text>
+
+        <!-- Streamlit -->
+        <rect x="196" y="236" width="104" height="32" rx="16" fill="#161f26" stroke="#2c3e4d" stroke-width="1" />
+        <circle cx="214" cy="252" r="4" fill="#ff6b6b" />
+        <text x="225" y="256" fill="#dce6ef">Streamlit</text>
+
+        <!-- scikit-learn -->
+        <rect x="312" y="236" width="126" height="32" rx="16" fill="#161f26" stroke="#2c3e4d" stroke-width="1" />
+        <circle cx="330" cy="252" r="4" fill="#f59f00" />
+        <text x="341" y="256" fill="#dce6ef">scikit-learn</text>
+
+        <!-- 25 Tests -->
+        <rect x="450" y="236" width="116" height="32" rx="16" fill="#11221b" stroke="#285842" stroke-width="1" />
+        <circle cx="468" cy="252" r="4" fill="#68efad">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+        </circle>
+        <text x="479" y="256" fill="#9df7cb">25/25 Tests</text>
+      </g>
+    </g>
+
+    <!-- RIGHT SECTION: Three staggered floating glass forecast cards -->
+
+    <!-- Card A: 7-Day Forecast (floats up/down) -->
+    <g filter="url(#cardShadow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      <rect x="662" y="54" width="236" height="114" rx="14" fill="url(#cardGrad)" stroke="#68efad" stroke-opacity="0.32" stroke-width="1.2" />
+      <circle cx="682" cy="76" r="3.5" fill="#68efad">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite" />
+      </circle>
+      <text x="694" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#8ea3b0">7-DAY FORECAST</text>
+      <text x="680" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#f3f6fa">7,652.2 units</text>
+      <text x="680" y="131" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#68efad">Jan 1–7, 2026</text>
+      <!-- Mini glowing animated sparkline (always visible track + flowing trace) -->
+      <path d="M680 153 L712 141 L744 150 L776 138 L808 144 L840 154 L878 145" fill="none" stroke="#68efad" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M680 153 L712 141 L744 150 L776 138 L808 144 L840 154 L878 145" fill="none" stroke="#68efad" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90 140">
+        <animate attributeName="stroke-dashoffset" values="230;0" dur="3.4s" repeatCount="indefinite" />
+      </path>
+      <circle cx="878" cy="145" r="3.2" fill="#68efad" filter="url(#glow)">
+        <animate attributeName="r" values="2.5;4.2;2.5" dur="2.1s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Card B: Seasonal Growth (floats opposite phase) -->
+    <g filter="url(#cardShadow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="6.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      <rect x="928" y="76" width="210" height="92" rx="14" fill="url(#cardGrad)" stroke="#5c9ce6" stroke-opacity="0.32" stroke-width="1.2" />
+      <circle cx="948" cy="98" r="3.5" fill="#5c9ce6" />
+      <text x="960" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#8ea3b0">Q4 YoY GROWTH</text>
+      <text x="946" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#68efad">+11.5%</text>
+      <text x="946" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#7f93a3">Seasonal factor</text>
+      <!-- Mini animated bars -->
+      <rect x="1068" y="140" width="9" height="16" rx="2" fill="#5c9ce6" opacity="0.55">
+        <animate attributeName="height" values="14;18;14" dur="3.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="142;138;142" dur="3.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="1082" y="132" width="9" height="24" rx="2" fill="#5c9ce6" opacity="0.75">
+        <animate attributeName="height" values="21;26;21" dur="3.2s" begin="0.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="135;130;135" dur="3.2s" begin="0.3s" repeatCount="indefinite" />
+      </rect>
+      <rect x="1096" y="122" width="9" height="34" rx="2" fill="#68efad" opacity="0.8">
+        <animate attributeName="height" values="30;36;30" dur="3.2s" begin="0.6s" repeatCount="indefinite" />
+        <animate attributeName="y" values="126;120;126" dur="3.2s" begin="0.6s" repeatCount="indefinite" />
+      </rect>
+      <rect x="1110" y="114" width="9" height="42" rx="2" fill="#68efad">
+        <animate attributeName="height" values="38;44;38" dur="3.2s" begin="0.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="118;112;118" dur="3.2s" begin="0.9s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Card C: Catalog Coverage (floats gentle phase) -->
+    <g filter="url(#cardShadow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      <rect x="772" y="198" width="268" height="90" rx="14" fill="url(#cardGrad)" stroke="#30414d" stroke-opacity="0.9" stroke-width="1.2" />
+      <circle cx="792" cy="220" r="3.5" fill="#68efad" />
+      <text x="804" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#8ea3b0">CATALOG COVERAGE</text>
+      <text x="790" y="254" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f3f6fa">8,000 products</text>
+      <text x="790" y="272" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9fb0be">16 categories  ·  672 observed days</text>
+      <!-- Subtle progress shimmer track -->
+      <rect x="962" y="220" width="60" height="5" rx="2.5" fill="#23303a" />
+      <rect x="962" y="220" width="44" height="5" rx="2.5" fill="#68efad">
+        <animate attributeName="width" values="38;54;38" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      </rect>
+    </g>
+
+    <!-- Outer rounded frame border -->
+    <rect x="2" y="2" width="1196" height="336" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+  </g>
+</svg>
