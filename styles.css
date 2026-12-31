@@ -1,0 +1,145 @@
+/* Preserve Streamlit's native controls, keyboard navigation and focus rings. */
+:root { --mint: #6af3ae; --fg: #f3f6fa; --muted: #b7c1cc; --line: #394049; }
+[data-testid="stHeader"], [data-testid="stToolbar"], #MainMenu, footer {display:none}
+.stApp {background: #101214; color:var(--fg);font-family: "Segoe UI", Arial, sans-serif}
+.stMainBlockContainer {max-width:1570px; padding:12px clamp(16px,2.1vw,36px) 30px}
+[data-testid="stVerticalBlock"] {gap: 1rem}
+[data-testid="stHorizontalBlock"] {gap: 16px}
+.stApp h1, .stApp h2 {color:var(--fg);font-family:inherit;letter-spacing:-.035em;line-height:1.2;padding:0;margin:0}
+.stApp h1 {font-size:clamp(26px,2.25vw,37px);font-weight:730}
+.stApp h2 {font-size:clamp(19px,1.55vw,25px);font-weight:680}
+.st-key-header {border-bottom:1px solid var(--line);padding-bottom:10px}
+.st-key-header [data-testid="stHorizontalBlock"] {gap:12px}
+.brand, .badge, .brandmark, .cardtitle {display:flex;align-items:center}
+.brand {font-weight:700;font-size:clamp(19px,1.75vw,28px);gap:10px;letter-spacing:-.045em}
+.brandmark {width:37px;height:37px;justify-content:center;align-items:end;gap:3px;
+  padding-bottom:9px;background:#084a3d;border:1px solid #18755a;border-radius:9px}
+.brandmark i {display:block;width:4px;height:8px;border-radius:1px;background:#acffda}
+.brandmark i:nth-child(2){height:13px}.brandmark i:nth-child(3){height:19px}
+.badge {border:1px solid var(--line);border-radius:9px;justify-content:center;gap:8px;
+  font-size:14px;white-space:nowrap;padding:9px 8px;line-height:1.3}
+.badge b {width:9px;height:9px;background:#ffd26c;border-radius:50%}
+.st-key-heading {margin:2px 0}
+.st-key-filters, .st-key-scenario, .st-key-chart, .summary section {background:#1a1d20;border:1px solid #434950;border-radius:13px}
+.st-key-filters {padding:13px 17px 16px}
+.st-key-filters [data-testid="stHorizontalBlock"] {gap:14px}
+[data-testid="stWidgetLabel"] p, .fieldlabel {font-size:15px; font-weight:500;color:var(--fg)}
+[data-testid="stWidgetLabel"] {margin-bottom:5px}
+.stApp button {border-radius:8px;font-family:inherit;font-weight:550}
+.stApp button p {font-size:15px;white-space:nowrap}
+.stApp button[kind="primary"], .stApp button[kind="primary"] * {color:#062919;font-weight:700}
+.stApp button[kind="primary"] {border:0;background:var(--mint);min-height:42px}
+.stApp button[kind="primary"]:hover {background:#8afdc7}
+.stApp [data-testid="stButtonGroup"] button {min-height:40px;white-space:nowrap;padding:6px 8px;background:#111417}
+.stApp [data-testid="stButtonGroup"] button[aria-checked=true] {background:var(--mint);color:#082a1c;border-color:var(--mint)}
+.stApp [data-testid="stButtonGroup"] button[aria-checked=true] * {color:inherit;font-weight:650}
+.stApp :is(.st-key-level,.st-key-score_level) [data-testid="stButtonGroup"] button[aria-checked=true] {background:#137d56;color:white;border-color:#269a71}
+.stApp .st-key-nav [data-testid="stButtonGroup"] button {background:none;border:0;border-radius:0;
+  border-bottom:2px solid transparent;min-width:fit-content;color:#c6cbd2}
+.stApp .st-key-nav [data-testid="stButtonGroup"] button:hover {color:var(--mint)}
+.stApp .st-key-nav [data-testid="stButtonGroup"] button[aria-checked=true] {background:none;color:white;border-bottom-color:var(--mint)}
+.st-key-filters [data-baseweb="select"] > div, .stApp [data-baseweb="input"] {border:1px solid #525860;background:#121518;border-radius:8px}
+.st-key-results {gap:16px}
+.summary, .moneyrow {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.summary section {padding:15px 19px 16px}
+.summary strong,.moneyrow strong,.order strong {display:block;line-height:1.2;font-size:clamp(23px,2.05vw,34px);
+  font-weight:700;letter-spacing:-.025em;margin:7px 0 4px;overflow-wrap:anywhere}
+.summary small,.moneyrow small,.order small {display:block;color:var(--muted);font-size:clamp(13px,1vw,16px);line-height:1.4}
+.cardtitle, .moneyrow span,.order span {color:#eef2f7;font-size:clamp(14px,1.13vw,18px);font-weight:570}
+.cardtitle img {margin-right:9px;flex:none}
+.stocknote {text-align:right;color:#bfc9cd;font-size:13px}
+.mint,.order strong {color:var(--mint)}.coral {color:#ff928c}
+.revenue {border:1px solid #468171;background:linear-gradient(110deg,#112e29,#142423);
+  border-radius:13px;padding:18px 26px}
+.moneyrow {grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.moneyrow>div {padding:0 10px}
+.moneyrow>div+div {border-left:1px solid #4e6d67;padding-left:clamp(18px,3.2vw,52px)}
+.moneyrow strong {font-size:clamp(24px,2.75vw,43px);font-variant-numeric:tabular-nums;margin:3px 0}
+.moneyrow small {color:#d0dbd6}
+.rail {margin:15px 4px 0;height:11px;background:#ff938b;border-radius:7px;overflow:hidden}
+.rail div {height:100%;background:#6bf2ac}
+.stApp .st-key-scenario,.stApp .st-key-chart {padding:18px 20px}
+.st-key-scenario [data-testid="stHorizontalBlock"] {gap:8px}
+.st-key-scenario input {font-weight:640;color:#fff;font-size:17px}
+.order {background:#102f29;border:1px solid #357a68;padding:14px 17px;border-radius:10px}
+.order strong {font-size:30px;margin:4px 0}
+.st-key-reset button {color:#b7cdd0}
+.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] * {color:#b5bfcb}
+.stApp [data-testid="stCaptionContainer"] p {font-size:13px;color:#aeb8c3}
+.st-key-chart [data-testid="stPlotlyChart"],
+.st-key-actualchart [data-testid="stPlotlyChart"] {container-type:inline-size}
+/* Keep the first label visible even for a single day. Plotly also inserts
+   axis titles in this same SVG group, so count only point labels. */
+@container (max-width:720px) {
+  .annotation:nth-child(even of .annotation):not(:last-child) {display:none}
+}
+@container (max-width:470px) {
+  .annotation:nth-child(4n+3 of .annotation):not(:last-child),
+  .annotation:nth-last-child(2 of .annotation):not([data-index="0"]) {display:none}
+  g:has(> .xtick:nth-child(5 of .xtick)) > .xtick:nth-child(even of .xtick) {display:none}
+}
+.stApp .st-key-monthly {background:#1a1d20;border:1px solid #434950;border-radius:13px;padding:18px 20px}
+.stApp .st-key-sales_months [data-tag] {background:#174739;border:1px solid #357762}
+.stApp .st-key-sales_months [data-tag] :is(span,button) {color:#d2ffea;font-weight:550}
+.month-scope {font-size:14px;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+.stApp .month-table {width:100%;table-layout:fixed;border-collapse:collapse;margin:0;
+  color:var(--fg);font-variant-numeric:tabular-nums;font-size:16px}
+.stApp .month-table th,.stApp .month-table td {padding:14px 16px;border:0;
+  border-bottom:1px solid var(--line);background:transparent;text-align:right}
+.stApp .month-table th:first-child {width:20%;text-align:left;padding-left:0;white-space:nowrap}
+.stApp .month-table th:last-child,.stApp .month-table td:last-child {padding-right:0}
+.stApp .month-table thead th {font-size:14px;color:var(--muted);font-weight:550;padding-top:4px}
+.stApp .month-table tbody th {font-weight:550}
+.month-cell {display:flex;align-items:center;justify-content:flex-end;gap:18px}
+.month-track {background:#343b44;border-radius:5px;height:8px;flex:1}
+.month-track i {display:block;background:#83acff;height:100%;border-radius:5px}
+.month-table td:last-child i {background:var(--mint)}
+.month-value {min-width:8ch;font-weight:650;position:relative;white-space:nowrap;cursor:help}
+.month-table td:last-child .month-value {min-width:10ch}
+.month-value:is(:hover,:focus)::after {content:attr(data-exact);position:absolute;right:0;
+  bottom:calc(100% + 5px);padding:6px 10px;color:var(--fg);background:#101619;border:1px solid #76dfb9;
+  border-radius:7px;font-size:14px;z-index:4;box-shadow:0 2px 12px #0006}
+.stApp .month-table .month-total>* {border:0;padding-bottom:0;color:var(--mint);font-weight:700}
+.month-total .month-track,.month-table tbody tr:only-child .month-track {display:none}
+@media (max-width:680px) {
+  .stApp .st-key-monthly {padding:14px 12px}
+  .stApp .month-table {font-size:14px}
+  .stApp .month-table th,.stApp .month-table td {padding:12px 3px}
+  .stApp .month-table th:first-child {width:28%}
+  .stApp .month-table thead th {font-size:13px}
+  .month-track {display:none}
+  .month-cell {gap:0}
+}
+@media (max-width:1150px) {
+  .stApp button p {font-size:13px}
+  .st-key-filters [data-testid="stHorizontalBlock"] {gap:8px}
+  .summary section {padding:12px}
+  .brandmark {width:30px}
+  .badge {font-size:12px;padding:10px 4px}
+  .stApp .st-key-scenario,.stApp .st-key-chart {padding:14px}
+  .fieldlabel {font-size:13px}
+}
+@media (max-width:900px) {
+  .stMainBlockContainer {padding:12px 14px 25px}
+  .summary {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .revenue {padding:15px 12px}
+  .moneyrow>div+div {padding-left:12px}
+  .moneyrow strong {font-size:21px}
+  .moneyrow>div {padding:0 5px}
+  .st-key-header [data-testid="stHorizontalBlock"], .st-key-filters [data-testid="stHorizontalBlock"] {flex-wrap:wrap}
+  .st-key-header [data-testid="stColumn"], .st-key-filters [data-testid="stColumn"] {flex:1 1 39%;min-width:180px}
+}
+@media (max-width:680px) {
+  .moneyrow {grid-template-columns:1fr;gap:10px}
+  .moneyrow>div,.moneyrow>div+div {border:0;padding:0 4px;display:grid;grid-template-columns:1fr auto;align-items:center}
+  .moneyrow small {grid-column:1 / -1;font-size:12px}
+  .moneyrow strong {font-size:19px}
+  .stApp button p {font-size:13px}
+  .badge {display:none}
+  .summary strong {font-size:21px}
+  .st-key-scenario [data-testid="stHorizontalBlock"] {flex-wrap:nowrap}
+  .st-key-scenario [data-testid="stColumn"] {min-width:0!important}
+  .st-key-filters {padding:12px}
+  .cardtitle {font-size:13px}
+  .cardtitle img {display:none}
+}

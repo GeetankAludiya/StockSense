@@ -1,0 +1,41 @@
+{
+  "metric": "minimum unrounded validation MAE within each level",
+  "validation_months": [
+    "2025-07",
+    "2025-08",
+    "2025-09"
+  ],
+  "test_months": [
+    "2025-10",
+    "2025-11",
+    "2025-12"
+  ],
+  "horizon": "expanding history, one month ahead, days 1-28",
+  "features": {
+    "category": "lag 1, mean 3, trend, month and category indicators",
+    "product": "lag 1, mean 3, fraction active in last 3, trend, month indicators",
+    "scaling": "standardize on training rows at each origin",
+    "lasso": {
+      "tol": 1e-07,
+      "max_iter": 20000
+    },
+    "poisson_solver": "newton-cholesky"
+  },
+  "levels": {
+    "Business": {
+      "model": "Ridge_tuned",
+      "alpha": 10.0,
+      "reference": "Seasonal_Mean_Growth"
+    },
+    "Category": {
+      "model": "Lasso_fixed",
+      "alpha": 0.01,
+      "reference": "Seasonal_Mean_Growth"
+    },
+    "Product": {
+      "model": "Global_Poisson",
+      "alpha": 0.1,
+      "reference": "Growth_equal"
+    }
+  }
+}
